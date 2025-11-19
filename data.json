@@ -1,0 +1,29 @@
+[
+{
+    "nome" : "Grand Theft Auto V",
+    "ano" : 2013,
+    "descricao" : "Grand Theft Auto V para PC oferece aos jogadores a opção de explorar o gigantesco e premiado mundo de Los Santos e Blaine County em resoluções de até 4K e além, assim como a chance de experimentar o jogo rodando a 60 FPS (quadros por segundo).",
+    "link" : "https://store.steampowered.com/app/271590/Grand_Theft_Auto_V_Legacy/"
+},
+
+{
+    "nome" : "Forza Horizon 5",
+    "ano" : 2021,
+    "descricao" : "Explore as paisagens vibrantes de mundo aberto do México com diversão e velocidade sem limites com os melhores carros do mundo.",
+    "link" : "https://store.steampowered.com/app/1551360/Forza_Horizon_5/"
+},
+
+{
+    "nome" : "Resident Evil 4",
+    "ano" : 2023,
+    "descricao" : "Sobrevivência é apenas o começo. Seis anos se passaram desde o desastre biológico em Raccoon City. Leon S. Kennedy, um dos sobreviventes, segue o rastro da raptada filha do presidente até uma vila europeia isolada, onde há algo terrivelmente errado com os habitantes.",
+    "link" : "https://store.steampowered.com/app/2050650/Resident_Evil_4/"
+},
+
+{
+    "nome" : "Mortal Kombat 11",
+    "ano" : 2019,
+    "descricao" : "Mortal Kombat está de volta, melhor do que nunca, em uma evolução da icônica franquia.",
+    "link" : "https://store.steampowered.com/app/976310/Mortal_Kombat_11/"
+}
+]
