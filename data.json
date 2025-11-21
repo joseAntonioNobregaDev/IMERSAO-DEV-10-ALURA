@@ -1,33 +1,177 @@
 [
-{
-    "img" : "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/271590/header.jpg?t=1753979045",
-    "nome" : "Grand Theft Auto V",
-    "ano" : 2013,
-    "descricao" : "Grand Theft Auto V para PC oferece aos jogadores a opção de explorar o gigantesco e premiado mundo de Los Santos e Blaine County em resoluções de até 4K e além, assim como a chance de experimentar o jogo rodando a 60 FPS (quadros por segundo).",
-    "link" : "https://store.steampowered.com/app/271590/Grand_Theft_Auto_V_Legacy/"
-},
-
-{
-    "img" : "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1551360/header.jpg?t=1746471508",
-    "nome" : "Forza Horizon 5",
-    "ano" : 2021,
-    "descricao" : "Explore as paisagens vibrantes de mundo aberto do México com diversão e velocidade sem limites com os melhores carros do mundo.",
-    "link" : "https://store.steampowered.com/app/1551360/Forza_Horizon_5/"
-},
-
-{
-    "img" : "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2050650/header.jpg?t=1736385712",
-    "nome" : "Resident Evil 4",
-    "ano" : 2023,
-    "descricao" : "Sobrevivência é apenas o começo. Seis anos se passaram desde o desastre biológico em Raccoon City. Leon S. Kennedy, um dos sobreviventes, segue o rastro da raptada filha do presidente até uma vila europeia isolada, onde há algo terrivelmente errado com os habitantes.",
-    "link" : "https://store.steampowered.com/app/2050650/Resident_Evil_4/"
-},
-
-{
-    "img" : "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/976310/header.jpg?t=1747925751",
-    "nome" : "Mortal Kombat 11",
-    "ano" : 2019,
-    "descricao" : "Mortal Kombat está de volta, melhor do que nunca, em uma evolução da icônica franquia.",
-    "link" : "https://store.steampowered.com/app/976310/Mortal_Kombat_11/"
-}
+  {
+    "nome": "Cyberpunk 2077",
+    "descricao": "Um RPG de ação e aventura em mundo aberto ambientado na megalópole de Night City, onde você joga como um mercenário fora da lei.",
+    "data_criacao": "2020",
+    "link": "https://store.steampowered.com/app/1091500/Cyberpunk_2077/",
+    "img": "https://cdn.akamai.steamstatic.com/steam/apps/1091500/header.jpg"
+  },
+  {
+    "nome": "Elden Ring",
+    "descricao": "Um jogo de RPG de ação épico desenvolvido pela FromSoftware, com um vasto mundo de fantasia sombria para explorar.",
+    "data_criacao": "2022",
+    "link": "https://store.steampowered.com/app/1245620/ELDEN_RING/",
+    "img": "https://cdn.akamai.steamstatic.com/steam/apps/1245620/header.jpg"
+  },
+  {
+    "nome": "Hades",
+    "descricao": "Um roguelite de ação rápido onde você desafia o Deus dos Mortos, usando os poderes míticos do Olimpo para escapar do Submundo.",
+    "data_criacao": "2020",
+    "link": "https://store.steampowered.com/app/1145360/Hades/",
+    "img": "https://cdn.akamai.steamstatic.com/steam/apps/1145360/header.jpg"
+  },
+  {
+    "nome": "Stardew Valley",
+    "descricao": "Assuma a antiga fazenda de seu avô no campo. Armado apenas com ferramentas manuais e algumas moedas, comece sua nova vida.",
+    "data_criacao": "2016",
+    "link": "https://store.steampowered.com/app/413150/Stardew_Valley/",
+    "img": "https://cdn.akamai.steamstatic.com/steam/apps/413150/header.jpg"
+  },
+  {
+    "nome": "Red Dead Redemption 2",
+    "descricao": "Uma épica história de honra e lealdade no alvorecer da era moderna. Um mundo aberto vasto e atmosférico.",
+    "data_criacao": "2019",
+    "link": "https://store.steampowered.com/app/1174180/Red_Dead_Redemption_2/",
+    "img": "https://cdn.akamai.steamstatic.com/steam/apps/1174180/header.jpg"
+  },
+  {
+    "nome": "Baldur's Gate 3",
+    "descricao": "Reúna seu grupo e retorne aos Reinos Esquecidos em uma história de companheirismo e traição, sacrifício e sobrevivência.",
+    "data_criacao": "2023",
+    "link": "https://store.steampowered.com/app/1086940/Baldurs_Gate_3/",
+    "img": "https://cdn.akamai.steamstatic.com/steam/apps/1086940/header.jpg"
+  },
+  {
+    "nome": "Doom Eternal",
+    "descricao": "O Slayer retorna para uma experiência FPS brutal e acelerada, enfrentando hordas demoníacas em uma Terra invadida.",
+    "data_criacao": "2020",
+    "link": "https://store.steampowered.com/app/782330/DOOM_Eternal/",
+    "img": "https://cdn.akamai.steamstatic.com/steam/apps/782330/header.jpg"
+  },
+  {
+    "nome": "Terraria",
+    "descricao": "Explore, lute, cave e construa! Esteja você em busca de aventura, riqueza ou glória, Terraria está à sua espera.",
+    "data_criacao": "2011",
+    "link": "https://store.steampowered.com/app/105600/Terraria/",
+    "img": "https://cdn.akamai.steamstatic.com/steam/apps/105600/header.jpg"
+  },
+  {
+    "nome": "Factorio",
+    "descricao": "Construa e mantenha fábricas automatizadas para produzir itens de complexidade crescente. Expanda sua fábrica e proteja-a.",
+    "data_criacao": "2020",
+    "link": "https://store.steampowered.com/app/427520/Factorio/",
+    "img": "https://cdn.akamai.steamstatic.com/steam/apps/427520/header.jpg"
+  },
+  {
+    "nome": "Slay the Spire",
+    "descricao": "Combine o gênero deckbuilding com jogos roguelike. Crie um baralho único e enfrente monstros bizarros.",
+    "data_criacao": "2019",
+    "link": "https://store.steampowered.com/app/646570/Slay_the_Spire/",
+    "img": "https://cdn.akamai.steamstatic.com/steam/apps/646570/header.jpg"
+  },
+  {
+    "nome": "Celeste",
+    "descricao": "Ajude Madeline a sobreviver a seus demônios internos em sua jornada até o topo da Montanha Celeste neste jogo de plataforma ultradesafiador.",
+    "data_criacao": "2018",
+    "link": "https://store.steampowered.com/app/504230/Celeste/",
+    "img": "https://cdn.akamai.steamstatic.com/steam/apps/504230/header.jpg"
+  },
+  {
+    "nome": "Deep Rock Galactic",
+    "descricao": "Um FPS cooperativo de ficção científica com Anões espaciais durões, ambientes 100% destrutíveis e hordas infinitas de monstros.",
+    "data_criacao": "2020",
+    "link": "https://store.steampowered.com/app/548430/Deep_Rock_Galactic/",
+    "img": "https://cdn.akamai.steamstatic.com/steam/apps/548430/header.jpg"
+  },
+  {
+    "nome": "Disco Elysium - The Final Cut",
+    "descricao": "Um RPG inovador de mundo aberto. Você é um detetive com um sistema de habilidades único e uma cidade inteira para traçar seu caminho.",
+    "data_criacao": "2019",
+    "link": "https://store.steampowered.com/app/632470/Disco_Elysium__The_Final_Cut/",
+    "img": "https://cdn.akamai.steamstatic.com/steam/apps/632470/header.jpg"
+  },
+  {
+    "nome": "Portal 2",
+    "descricao": "O premiado jogo de quebra-cabeça e aventura que expande a jogabilidade inovadora do Portal original com portais e manipulação de gravidade.",
+    "data_criacao": "2011",
+    "link": "https://store.steampowered.com/app/620/Portal_2/",
+    "img": "https://cdn.akamai.steamstatic.com/steam/apps/620/header.jpg"
+  },
+  {
+    "nome": "The Witcher 3: Wild Hunt",
+    "descricao": "Um RPG de mundo aberto baseado em história ambientado em um universo de fantasia visualmente deslumbrante cheio de escolhas morais.",
+    "data_criacao": "2015",
+    "link": "https://store.steampowered.com/app/292030/The_Witcher_3_Wild_Hunt/",
+    "img": "https://cdn.akamai.steamstatic.com/steam/apps/292030/header.jpg"
+  },
+  {
+    "nome": "Rust",
+    "descricao": "O único objetivo em Rust é sobreviver. Supere a sede, a fome e o frio, enquanto cria armas, constrói bases e faz alianças.",
+    "data_criacao": "2018",
+    "link": "https://store.steampowered.com/app/252490/Rust/",
+    "img": "https://cdn.akamai.steamstatic.com/steam/apps/252490/header.jpg"
+  },
+  {
+    "nome": "Monster Hunter World",
+    "descricao": "Cace monstros ferozes em um ecossistema vivo. Utilize o ambiente e a vida selvagem para conquistar suas presas.",
+    "data_criacao": "2018",
+    "link": "https://store.steampowered.com/app/582010/Monster_Hunter_World/",
+    "img": "https://cdn.akamai.steamstatic.com/steam/apps/582010/header.jpg"
+  },
+  {
+    "nome": "Sea of Thieves",
+    "descricao": "Uma experiência de pirataria em mundo compartilhado. Seja o pirata que você sempre sonhou ser, navegando, lutando e explorando.",
+    "data_criacao": "2020",
+    "link": "https://store.steampowered.com/app/1172620/Sea_of_Thieves/",
+    "img": "https://cdn.akamai.steamstatic.com/steam/apps/1172620/header.jpg"
+  },
+  {
+    "nome": "Sid Meier's Civilization VI",
+    "descricao": "Um jogo de estratégia 4X onde você tenta construir um império que resista ao teste do tempo. Lidere sua civilização desde a Idade da Pedra.",
+    "data_criacao": "2016",
+    "link": "https://store.steampowered.com/app/289070/Sid_Meiers_Civilization_VI/",
+    "img": "https://cdn.akamai.steamstatic.com/steam/apps/289070/header.jpg"
+  },
+  {
+    "nome": "Subnautica",
+    "descricao": "Você caiu em um planeta oceânico. Explore recifes de coral, vulcões e cavernas para sobreviver e tentar encontrar uma saída.",
+    "data_criacao": "2018",
+    "link": "https://store.steampowered.com/app/264710/Subnautica/",
+    "img": "https://cdn.akamai.steamstatic.com/steam/apps/264710/header.jpg"
+  },
+  {
+    "nome": "Hollow Knight",
+    "descricao": "Aventure-se em um vasto reino em ruínas de insetos e heróis. Um Metroidvania desenhado à mão aclamado pela crítica.",
+    "data_criacao": "2017",
+    "link": "https://store.steampowered.com/app/367520/Hollow_Knight/",
+    "img": "https://cdn.akamai.steamstatic.com/steam/apps/367520/header.jpg"
+  },
+  {
+    "nome": "Death Stranding Director's Cut",
+    "descricao": "Assuma o papel de Sam Bridges e enfrente um mundo transformado pelo Death Stranding. Reúna a humanidade fragmentada.",
+    "data_criacao": "2020",
+    "link": "https://store.steampowered.com/app/1850570/DEATH_STRANDING_DIRECTORS_CUT/",
+    "img": "https://cdn.akamai.steamstatic.com/steam/apps/1850570/header.jpg"
+  },
+  {
+    "nome": "Valheim",
+    "descricao": "Um jogo brutal de exploração e sobrevivência ambientado em um purgatório processual inspirado na mitologia nórdica.",
+    "data_criacao": "2021",
+    "link": "https://store.steampowered.com/app/892970/Valheim/",
+    "img": "https://cdn.akamai.steamstatic.com/steam/apps/892970/header.jpg"
+  },
+  {
+    "nome": "It Takes Two",
+    "descricao": "Uma aventura de plataforma cooperativa feita puramente para dois. Joguem como dois bonecos presos por um feitiço mágico.",
+    "data_criacao": "2021",
+    "link": "https://store.steampowered.com/app/1426210/It_Takes_Two/",
+    "img": "https://cdn.akamai.steamstatic.com/steam/apps/1426210/header.jpg"
+  },
+  {
+    "nome": "Persona 5 Royal",
+    "descricao": "Vista a máscara do Joker e junte-se aos Phantom Thieves of Hearts na luta contra a corrupção na sociedade.",
+    "data_criacao": "2022",
+    "link": "https://store.steampowered.com/app/1687950/Persona_5_Royal/",
+    "img": "https://cdn.akamai.steamstatic.com/steam/apps/1687950/header.jpg"
+  }
 ]

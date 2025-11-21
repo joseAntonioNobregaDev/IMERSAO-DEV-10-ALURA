@@ -25,7 +25,7 @@ function exebirCards(dados) {
         article.innerHTML = `
         <img src="${dado.img}" alt="Jogo">
         <h2>${dado.nome}</h2>
-        <p>${dado.ano}</p>
+        <p>${dado.data_criacao}</p>
         <p>${dado.descricao}</p>
         <a href="${dado.link}" target="_blank">Comprar</a>
         `
